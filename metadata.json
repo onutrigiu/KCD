@@ -1,0 +1,7 @@
+{
+  "name": "FiscalAI - Leitor Inteligente",
+  "description": "Transforme fotos de notas fiscais em dados categorizados e relatórios de texto usando IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
